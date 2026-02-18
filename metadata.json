@@ -1,0 +1,5 @@
+{
+  "name": "Modern Minimalist Calculator",
+  "description": "A sleek, responsive, and accessible calculator featuring dark/light modes, keyboard support, and a clean modern aesthetic built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
